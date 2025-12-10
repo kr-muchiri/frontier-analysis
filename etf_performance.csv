@@ -1,0 +1,9 @@
+Ticker,Name,Total Return (%),Ann. Vol (%),Max DD (%),Sharpe
+SPY,S&P 500 (US),159.0,19.8,-33.7,0.70
+EFA,EAFE (Developed ex-US),55.0,18.7,-33.9,0.27
+AGG,US Aggregate Bonds,6.1,6.4,-18.4,-0.44
+FM,iShares Frontier 100,23.8,16.0,-37.1,0.05
+VNM,Vietnam,-17.5,23.1,-49.4,-0.20
+ARGT,Argentina,304.8,33.2,-57.5,0.75
+EEM,Emerging Markets,22.5,21.3,-39.8,0.08
+GLD,Gold,102.6,14.9,-22.0,0.59
